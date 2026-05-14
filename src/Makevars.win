@@ -1,0 +1,3 @@
+PKG_CFLAGS = -std=gnu99
+PKG_LIBS = -lws2_32
+OBJECTS = bridge.o init.o WebServer.o SocketsConWin.o

@@ -1,0 +1,14 @@
+Third-Party Notices
+
+This package vendors and redistributes source code from the BittyHTTP project.
+
+BittyHTTP is licensed under the MIT License. The BittyHTTP project states that
+you may use it in your product provided you keep the copyright notice at the
+top of the files. 
+
+BittyHTTP project homepage / repository:
+- https://github.com/TheBeef/BittyHTTP [1](https://www.rdocumentation.org/packages/tools/versions/3.6.2/topics/package_native_routine_registration_skeleton)
+
+The BittyHTTP source files remain under their original copyright and license
+terms. See the license header within the vendored BittyHTTP source files for
+the applicable copyright notice and MIT license grant.

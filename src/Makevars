@@ -1,0 +1,2 @@
+PKG_CFLAGS = -std=gnu99
+OBJECTS = bridge.o init.o WebServer.o SocketsCon.o

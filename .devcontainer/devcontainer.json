@@ -1,0 +1,16 @@
+{
+	"build": {
+		"dockerfile": "dockerfile"
+	},
+	"workspaceFolder": "/workspaces/bittyhttpr",
+ 	"workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/bittyhttpr,type=bind",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"REditorSupport.r", //R support VS code
+				"streetsidesoftware.code-spell-checker", //code spell checking
+				"Posit.air-vscode" //formatter
+			]
+		}
+	}
+}

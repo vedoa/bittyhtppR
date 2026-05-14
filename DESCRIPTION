@@ -1,0 +1,15 @@
+Package: bittyhttpR
+Type: Package
+Title: Minimal Polling HTTP Server for R Using BittyHTTP
+Version: 0.0.1
+Authors@R: 
+    person("Vedo", "Alagic", email = "vedo.alagic@outlook.com", role = c("aut", "cre"))
+Description: Provides a tiny single-threaded HTTP server for R driven by explicit polling,
+    embedding BittyHTTP sources. Handlers are registered in R and invoked synchronously
+    during polling ticks. Responses are strings with per-handler content-type.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+NeedsCompilation: yes
+Config/roxygen2/version: 8.0.0
+RoxygenNote: 7.3.3
